@@ -1,3 +1,11 @@
+
+# Data Science Roadmap
+
+A structured collection of Data Science concepts, theory notes, practical implementations, and projects.
+
+## Repository Structure
+
+```text
 Data-Science-Roadmap/
 │
 ├── 01-python/
@@ -7,6 +15,7 @@ Data-Science-Roadmap/
 │   ├── oops/
 │   └── file-handling/
 │
-├── 02-data-analysis/
-│   ├── numpy/
-│   ├── pandas/
+└── 04-data-analysis/
+    ├── numpy/
+    └── pandas/
+```
