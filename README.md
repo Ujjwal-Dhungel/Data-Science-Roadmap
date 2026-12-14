@@ -15,7 +15,14 @@ Data-Science-Roadmap/
 │   ├── oops/
 │   └── file-handling/
 │
-└── 04-data-analysis/
-    ├── numpy/
-    └── pandas/
+├── 04-data-analysis/
+│   ├── numpy/
+│   ├── pandas/
+│   ├── data-cleaning/
+│   └── exploratory-data-analysis/
+│
+├── 05-data-visualization/
+   ├── matplotlib/
+   ├── seaborn/
+   └── plotly/
 ```
